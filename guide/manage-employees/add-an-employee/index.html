@@ -80,10 +80,13 @@ window opens.</li>
 <li>Fill in every field marked with a star: <strong>Employee ID</strong>, <strong>First Name</strong>, <strong>Last Name</strong>, <strong>Email Address</strong>, <strong>Phone Number</strong>
 (a U.S. number like (555) 555-0123, or +country code for other countries), <strong>Date of Birth</strong>, <strong>Hiring Date</strong>,
 <strong>Employment Type</strong>, <strong>Work Location (Default)</strong>, <strong>Pay Type</strong>, and <strong>Rate</strong>. <strong>Role</strong> and <strong>Department</strong> can be left empty for now: the
-form says “Optional now. Needed before this employee is ready to pay,” and the <strong>Ready to pay</strong> card keeps listing them as missing until you set them. <strong>Discipline</strong> is optional. The <strong>Employee ID</strong> is pre-filled with your company’s next number (the highest all-digit ID plus one) when it can be worked out; you can change it, and a number already used in your company is still refused. The date of birth must
+form says “Optional now. Needed before this employee is ready to pay,” and the <strong>Ready to pay</strong> card keeps listing them as missing until you set them. <strong>Worker category</strong> is optional. The <strong>Employee ID</strong> is pre-filled with your company’s next number (the highest all-digit ID plus one) when it can be worked out; you can change it, and a number already used in your company is still refused. The date of birth must
 be in the past (and not before 1900) and the hiring date can’t be before it or more than a year ahead. The rate must be more than
 zero, with up to two decimals. These limits are checks for typing mistakes, not legal advice. <strong>Pay Type</strong> is
 <strong>Hourly</strong>, <strong>Per Visit</strong>, <strong>Per Shift</strong>, <strong>Daily</strong>, <strong>Salary</strong>, or <strong>Per Unit/Case</strong>, and the label under <strong>Rate</strong> follows it.
+Entry limits: the <strong>Employee ID</strong> can be up to 50 characters with no spaces, first and last names up to 100 characters each, and the <strong>Rate</strong>
+up to 1,000,000 (a sanity limit your administrator’s configuration can change). <strong>Phone Number</strong> is saved in international form: a U.S. number is stored with a leading +1 and no spaces or punctuation. Under <strong>Where</strong>, the optional <strong>Location indicator</strong> (On-Site, Remote, Hybrid or Traveling) is saved
+with the default work location.
 The window is one page with four sections: <strong>Who</strong>, <strong>Where</strong>, <strong>Pay</strong> and <strong>Taxes</strong>.
 Under <strong>Where</strong>, you can also enter the employee’s <strong>Home address</strong> (street, city, <strong>Home state</strong>, ZIP). It is optional on
 this page, but once you start it the street, city, home state and ZIP are all needed. The home state is the state where the
@@ -97,8 +100,8 @@ entered one, and the primary pay rate, then opens a <strong>Taxes</strong> step 
 open the employee’s profile and finish setup. Press <strong>Esc</strong> or the close button to leave without saving.</li>
 </ol>
 <p><strong>Role</strong> is the employee’s job role: what the person does at your company. It is not system access, and choosing one never
-changes what the person can do in the product. <strong>Discipline</strong> is a separate field: the worker’s professional classification, such
-as Registered Nurse. It is chosen from a searchable list, and <strong>+ Add a discipline</strong> adds one of your own. Reimbursement from Medicare
+changes what the person can do in the product. <strong>Worker category</strong> is a separate field: the worker’s professional or trade classification, such
+as Registered Nurse or Electrician (a healthcare company’s own wording for it is <em>discipline</em>). It is chosen from a searchable list, and <strong>+ Add a worker category</strong> adds one of your own. Reimbursement from Medicare
 or any payer is separate from employee pay.</p>
 <div class="sl-heading-wrapper level-h3"><h3 id="overtime">Overtime</h3><a class="sl-anchor-link" href="#overtime"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “Overtime”</span></a></div>
 <p>Under <strong>Pay</strong>, <strong>Overtime</strong> is optional. Choose <strong>Eligible for overtime (non-exempt)</strong>, <strong>Not eligible (exempt)</strong>, or leave it
