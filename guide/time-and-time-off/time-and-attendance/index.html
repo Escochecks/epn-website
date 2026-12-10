@@ -82,6 +82,13 @@ Approved hours are not yet used in payroll runs.</p>
 <li>Select <strong>Submit entry</strong>.</li>
 </ol>
 <p>An employee can have one entry per date. A second entry for the same date is refused.</p>
+<p>Each entry is checked when you submit it:</p>
+<ul>
+<li>Worked hours and overtime hours can’t be negative, and can have at most two decimal places.</li>
+<li>Worked hours plus overtime hours can’t be more than 24 in one day. Zero hours are allowed.</li>
+<li>The work date can’t be later than tomorrow or before January 1, 2000.</li>
+</ul>
+<p>The page tells you what to fix next to the fields, and what you typed stays in place.</p>
 <div class="sl-heading-wrapper level-h2"><h2 id="approve-reject-or-reopen">Approve, reject, or reopen</h2><a class="sl-anchor-link" href="#approve-reject-or-reopen"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “Approve, reject, or reopen”</span></a></div>
 <p>Each entry has a status: <em>Submitted</em>, <em>Approved</em>, or <em>Rejected</em>. The table shows the date, worked and overtime hours,
 status, and when the entry was submitted or approved.</p>
@@ -90,6 +97,14 @@ status, and when the entry was submitted or approved.</p>
 <li>On an <em>Approved</em> entry, select <strong>Reopen</strong>. This returns the entry to <em>Submitted</em> so it can be approved or rejected
 again. Hours can’t be edited on this screen.</li>
 </ul>
+<p>Only a <em>Submitted</em> entry can be approved or rejected, and only an <em>Approved</em> entry can be reopened on this screen. If
+someone else already changed the entry, the page says so and nothing changes.</p>
+<p><strong>A second person approves.</strong> The person who submitted an entry can’t approve or reject it, so a company needs at least two
+people with the approval permission. You also can’t approve, reject, or reopen the time of your own employee record when
+your sign-in is linked to it. In both cases the page tells you to ask another approver.</p>
+<p><strong>Locked pay periods.</strong> When a payroll run that covers the employee and the date has been approved, the pay period is
+locked. Entering, changing, approving, rejecting, or reopening hours in it is refused with a message that says so, and
+nothing is saved. Someone with permission to unlock the period has to reopen it first.</p>
 <p>Rejected entries show the reason you gave. A rejected entry has no further actions, and its date can’t be entered
 again on this screen.</p>
 <div class="sl-heading-wrapper level-h2"><h2 id="who-can-do-this">Who can do this</h2><a class="sl-anchor-link" href="#who-can-do-this"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “Who can do this”</span></a></div>
