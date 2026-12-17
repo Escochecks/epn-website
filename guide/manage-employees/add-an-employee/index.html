@@ -236,7 +236,15 @@ resend.</strong>, the email did not go out: check the employee’s email address
 Once they have created their account but not submitted their profile, the row shows <strong>Onboarding in Progress</strong>. Their
 invitation link has already been used, so <strong>Invite</strong> on that row emails a reminder with a link to the employee sign-in page
 instead. The employee signs in with their existing email and password and continues from the answers they already saved.
-You can send one reminder every minute or so. <strong>Edit</strong> stays unavailable until the employee submits.</p>
+You can send one reminder every minute or so.</p>
+<p>If the employee has stalled, select <strong>Edit</strong> on the <strong>Onboarding in Progress</strong> row. A window offers two choices:</p>
+<ul>
+<li><strong>Send sign-in reminder</strong> sends the same reminder as <strong>Invite</strong>.</li>
+<li><strong>Take over setup</strong> lets you finish the profile yourself. You confirm first. Everything the employee already saved is kept,
+their own setup steps close, and the profile opens for you to edit. The employee can still sign in, and their home page
+says that an administrator finished their setup. Taking over is recorded in the audit history with your name, and you
+need permission to edit employees.</li>
+</ul>
 <div class="sl-heading-wrapper level-h2"><h2 id="the-employee-profile">The employee profile</h2><a class="sl-anchor-link" href="#the-employee-profile"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “The employee profile”</span></a></div>
 <p>After the employee exists, the profile has five steps:</p>
 <table>
@@ -274,7 +282,10 @@ You can send one reminder every minute or so. <strong>Edit</strong> stays unavai
 <p><em>Pay Method and Bank Details</em> has no extra withholding fields. Extra withholding is set only in step 2, <strong>Taxes &amp; Exemptions</strong>.</p>
 <div class="sl-heading-wrapper level-h3"><h3 id="social-security-number-status-and-termination-date">Social Security number, status and termination date</h3><a class="sl-anchor-link" href="#social-security-number-status-and-termination-date"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “Social Security number, status and termination date”</span></a></div>
 <p>In step 1, <strong>SSN (last 4 digits)</strong> takes only the last four digits. A full Social Security number is not accepted and is not
-stored: if you paste one, the box refuses it and keeps what was there. <strong>Termination Date</strong> is always available. Entering a
+stored: if you paste one, the box refuses it and keeps what was there. Where full Social Security number entry is turned on,
+the box takes the whole number instead. There is no separate save button for it: it is saved with the rest of the page when you
+select <strong>Save and Continue</strong> or <strong>Save and Exit</strong>, and afterwards only the last four digits are shown. If the number can’t be
+saved, nothing on the page is saved and the reason shows under the box. <strong>Termination Date</strong> is always available. Entering a
 date sets <strong>Status</strong> to <strong>Terminated</strong>, and a terminated employee needs a date. Choosing another status clears the date.
 Nothing is saved until you select <strong>Save and Continue</strong> (or <strong>Save and Exit</strong>).</p>
 <div class="sl-heading-wrapper level-h3"><h3 id="pay-information">Pay Information</h3><a class="sl-anchor-link" href="#pay-information"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “Pay Information”</span></a></div>
