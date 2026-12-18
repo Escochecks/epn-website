@@ -129,10 +129,19 @@ for reference, and payroll does not use it yet. Changing it needs permission to 
 shown but can’t be changed.</li>
 <li><strong>Where hours come from</strong> shows your company’s setting. It is one setting for the whole company, not a choice for each
 employee, and it is recorded for reference only: hours are still typed on the pay run.</li>
-<li>Under <strong>Pay Type and Rate</strong>, select <strong>Add pay rate</strong>. <strong>Pay type</strong> is <strong>Hourly</strong>, <strong>Per Visit</strong>, <strong>Per Shift</strong>, <strong>Daily</strong>,
-<strong>Salary</strong>, or <strong>Per Unit/Case</strong>, and the help under <strong>Pay rate (USD)</strong> follows it. The rate must be more than zero, with up
+<li>Under <strong>Pay Type and Rate</strong>, select <strong>Add pay rate</strong>. <strong>How is this person paid?</strong> offers three choices: <strong>Hourly</strong>,
+<strong>Salary</strong> or <strong>Another way</strong>. <strong>Another way</strong> shows a <strong>Pay type</strong> list with <strong>Per Visit</strong>, <strong>Per Shift</strong>, <strong>Daily</strong> and
+<strong>Per Unit/Case</strong>. The help under <strong>Pay rate (USD)</strong> follows the choice. The rate must be more than zero, with up
 to two decimals, and up to 1,000,000 (a sanity limit your administrator’s configuration can change). Reimbursement from
 Medicare or any payer is separate from employee pay.</li>
+<li>For <strong>Salary</strong>, enter the amount paid on <strong>each paycheck</strong>, not the yearly amount. Payroll pays this amount every pay
+period. The pay summary also shows an approximate yearly figure for reference. A rate template that holds a yearly amount
+is not copied into the rate; the form shows the yearly figure so you can enter the per-paycheck amount yourself.</li>
+<li><strong>Deductions</strong> lists the deductions the employee has, with the amount and start date of each. Select <strong>+ Add deduction</strong>
+to add one in a side panel over the page, using the same form as step 4. Nothing you entered on the page is lost.
+<strong>Change</strong> edits a deduction from a date you choose, and <strong>Stop</strong> ends it after you confirm. Earlier payroll is not
+changed. <strong>Also available</strong> shows a few of your company’s other deductions; select one to open the form with it chosen.
+<strong>View all in step 4</strong> opens the full table.</li>
 </ul>
 <p>The home address is entered under <strong>Home/Residence Address</strong>, with <strong>Address Line 1</strong>, <strong>City</strong>, <strong>State</strong>, <strong>ZIP Code</strong> and
 <strong>Country</strong> marked as required. Once you start an address, the street, city, state and ZIP are all needed, and the ZIP must be
@@ -295,13 +304,19 @@ saved, nothing on the page is saved and the reason shows under the box. <strong>
 date sets <strong>Status</strong> to <strong>Terminated</strong>, and a terminated employee needs a date. Choosing another status clears the date.
 Nothing is saved until you select <strong>Save and Continue</strong> (or <strong>Save and Exit</strong>).</p>
 <div class="sl-heading-wrapper level-h3"><h3 id="pay-information">Pay Information</h3><a class="sl-anchor-link" href="#pay-information"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “Pay Information”</span></a></div>
-<p>In step 1, open <strong>Pay Information</strong> to see which of your company’s pay schedules the employee is on. You need permission
+<p>In step 1, open <strong>Pay Information</strong>. It starts with <strong>How [name] is paid</strong>, a short summary of the employee’s pay, pay
+schedule, overtime, pay method and department, followed by their benefits and deductions. Select <strong>Change</strong> (or <strong>Set up</strong>)
+on a line to go to the section where it is edited. If no pay rate is set, a note at the top says the employee can’t be paid
+yet, with <strong>Set up pay</strong>. <strong>+ Add benefit</strong> and <strong>+ Add deduction</strong> open the same side panel as on Payroll Details. Without
+permission to edit employees, the summary is shown without these actions.</p>
+<p>Below the summary, <strong>Pay schedule</strong> shows which of your company’s pay schedules the employee is on. You need permission
 to edit employees to change it.</p>
 <ul>
-<li>Choose the <strong>Pay Schedule</strong> from the schedules your company has set up. The <strong>Pay Period Start Date</strong> and <strong>Pay Day</strong>
+<li><strong>Which pay schedule should [name] use?</strong> Most employees use <strong>The company schedule</strong>. To pick another, choose
+<strong>A different schedule for [name]</strong>, then choose the <strong>Pay Schedule</strong> from the schedules your company has set up. The <strong>Pay Period Start Date</strong> and <strong>Pay Day</strong>
 are shown for reference and can’t be edited here. They come from the pay schedule itself.</li>
 <li>The first time, the schedule starts on the employee’s hiring date unless you enter an <strong>Effective Date</strong>.</li>
-<li>To move the employee to a different schedule later, select <strong>Use a different pay schedule for this employee</strong>, pick
+<li>To move the employee to a different schedule later, choose <strong>A different schedule for [name]</strong>, pick
 the schedule, and enter an <strong>Effective Date</strong> that is after the date of the last change. The earlier assignment stays
 on record.</li>
 <li>Select <strong>Save and Continue</strong>. If the schedule can’t be checked right now, nothing is saved and you can try again.</li>
@@ -312,8 +327,9 @@ saves the section you are on and leaves only if the save worked. If a section ca
 shows what to fix, and keeps what you typed. A section with nothing to save, such as a summary, shows <strong>Continue</strong>
 instead. Sections that add or end records, such as pay rates, benefits, or a reciprocity review, keep their own buttons.</p></div></aside>
 <div class="sl-heading-wrapper level-h2"><h2 id="benefits-and-deductions">Benefits and deductions</h2><a class="sl-anchor-link" href="#benefits-and-deductions"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “Benefits and deductions”</span></a></div>
-<p>Open the employee, then <strong>4. Additional Settings</strong>. <strong>Benefits / Deductions</strong> is the first tab. The table lists what the
-employee has now: <strong>Type</strong>, <strong>Name</strong>, <strong>Category</strong>, <strong>Tax Treatment</strong>, <strong>Employee Contribution</strong>, <strong>Employer Contribution</strong>,
+<p>Open the employee, then <strong>4. Additional Settings</strong>. <strong>Benefits / Deductions</strong> is the first tab. If anything was already
+added, for example from Payroll Details or the pay summary, a note at the top names it, so you can continue if nothing else
+is needed. The table lists what the employee has now: <strong>Type</strong>, <strong>Name</strong>, <strong>Category</strong>, <strong>Tax Treatment</strong>, <strong>Employee Contribution</strong>, <strong>Employer Contribution</strong>,
 <strong>Calculation</strong>, <strong>Frequency</strong>, <strong>Effective Date</strong>, <strong>Status</strong> and <strong>Action</strong>.</p>
 <ul>
 <li>
